@@ -1,0 +1,52 @@
+/* src/App.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Sarabun', 'Noto Sans Thai', system-ui, sans-serif;
+  background: #2d3047;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: 'Sarabun', 'Noto Sans Thai', system-ui, sans-serif;
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+input:focus {
+  outline: none;
+  border-color: rgba(109, 111, 255, 0.7) !important;
+  box-shadow: 0 0 0 2px rgba(109, 111, 255, 0.2);
+}
+
+select {
+  font-family: 'Sarabun', 'Noto Sans Thai', system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+  border-radius: 3px;
+}
+
+/* Import Thai font */
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&display=swap');
